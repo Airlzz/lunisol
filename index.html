@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>三象历 Lunisol</title>
+<meta name="description" content="三象历：一打开就看到今天的农历、宜忌和时辰吉凶。支持 iPhone、iPad 和 Apple Watch，通过 TestFlight 免费试用。">
+<meta property="og:title" content="三象历 · Lunisol">
+<meta property="og:description" content="今天宜什么、忌什么、哪个时辰好，打开就知道。">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<style>
+:root{color-scheme:light;--night:#141838;--deep:#0b0e27;--gold:#e3bf78;--cream:#fdf3e6;--ink:#2a1a12;--soft:#6f5646;--red:#b5440f;
+--serif:"Songti SC","Noto Serif SC","STSong",serif;--sans:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.7 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ol,ul{margin:0}
+h1,h2{font-family:var(--serif);line-height:1.2;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:20px;line-height:1.4}
+a{color:var(--red)}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,20px)}
+.in{max-width:1160px;margin:auto}
+.top{background:linear-gradient(#232a63,var(--night) 55%,var(--deep));color:#f8eedb;padding-block:24px 0;overflow:hidden}
+.bar{display:flex;align-items:center;gap:12px;font-weight:600}
+.bar img{width:40px;border-radius:10px}
+.bar a{margin-left:auto;color:var(--gold);text-decoration:none;padding:10px 0}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+.say{display:grid;gap:22px;justify-items:start;padding-block:56px}
+h1{font-size:clamp(38px,5.2vw,62px)}
+.say p{max-width:27em;color:#cfcbe0}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;border-radius:27px;background:var(--gold);color:#23180a;font-weight:600;text-decoration:none}
+.btn:hover{background:#f0d193}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.say small{font-size:14px;color:#a9a6c6}
+.pic{position:relative;align-self:end;height:620px}
+.pic .mark{position:absolute;width:780px;max-width:none;left:50%;top:-60px;transform:translateX(-50%)}
+.phone{border-radius:13% / 6%;border:7px solid #05060f;background:#05060f;box-shadow:0 30px 60px #0007}
+.pic .phone{position:absolute;width:310px;left:50%;top:70px;transform:translateX(-50%)}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,56px);margin-top:44px}
+.row article{display:grid;gap:10px;align-content:start}
+.crop{height:430px;overflow:hidden;border-radius:28px;background:#fff;margin-bottom:10px;box-shadow:0 12px 34px #7a4a2024}
+.crop img{width:100%}
+.row p,.more p{color:var(--soft);font-size:16px}
+.wrist{background:var(--red);color:#fff5ea}
+.wrist .in{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,6vw,90px);align-items:center}
+.wrist img{width:min(260px,62vw);border:12px solid #120b08;border-radius:60px}
+.more{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 48px;margin-top:26px}
+.wrist .more p{color:#ffe1cd}
+.steps{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.steps li{display:grid;gap:8px;align-content:start;border-top:2px solid var(--gold);padding-top:18px}
+.night{background:var(--night);color:#f8eedb}
+.night p{color:#cfcbe0}.night a:not(.btn){color:var(--gold)}
+.night .btn{margin-top:40px}
+.faq{display:grid;grid-template-columns:repeat(2,1fr);gap:32px 56px;margin-top:36px}
+.faq p{color:var(--soft);font-size:16px;margin-top:6px}
+footer{background:var(--deep);color:#a9a6c6;font-size:14px;padding:32px max(5vw,20px)}
+footer a{color:var(--gold)}
+@media(max-width:860px){
+.hero{grid-template-columns:1fr;gap:0}.say{padding-block:40px 20px}
+.pic{height:500px}.pic .mark{width:600px;top:-40px}.pic .phone{width:270px;top:40px}
+.row,.steps,.faq,.more{grid-template-columns:1fr}
+.crop{height:auto;max-height:460px}
+.wrist .in{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+  <div class="bar"><img src="img/icon.png" alt="" width="40" height="40"><span>三象历 Lunisol</span><a href="#install">怎么安装</a></div>
+  <div class="hero">
+    <div class="say">
+      <h1>今天宜什么，打开就知道</h1>
+      <p>三象历把农历、黄历和时辰吉凶放在第一屏，天气和日程也在手边。支持 iPhone、iPad 和 Apple Watch。</p>
+      <a class="btn" href="https://testflight.apple.com/join/rYrkyje3">用 TestFlight 免费试用</a>
+      <small>需要 iOS 17 或更新版本，手表需要 watchOS 10</small>
+    </div>
+    <div class="pic"><img class="mark" src="img/mark.svg" alt=""><img class="phone" src="img/home.jpg" width="720" height="1565" alt="首页：农历日期、今日宜忌、当前时辰吉凶和出行方位"></div>
+  </div>
+</div></header>
+<main>
+<section class="band"><div class="in">
+  <h2>每天用得上的老黄历</h2>
+  <div class="row">
+    <article><div class="crop"><img src="img/huangli.jpg" width="720" height="1565" loading="lazy" alt="黄历页：宜忌和今日通书"></div><h3>黄历</h3><p>每日宜忌、冲煞、值神、建除十二神和二十八宿，十二时辰逐一标出吉凶。</p></article>
+    <article><div class="crop"><img src="img/tools.jpg" width="720" height="1565" loading="lazy" alt="工具页：择吉日、日期换算、生肖与年龄"></div><h3>工具</h3><p>择吉日、公农历换算、生肖年龄，还有八字、奇门、罗盘和易卦。全部免费，不用登录。</p></article>
+    <article><div class="crop"><img src="img/weather.jpg" width="720" height="1565" loading="lazy" alt="天气页：气温、提醒和逐时预报"></div><h3>天气</h3><p>逐时与多日预报、空气质量和天气提醒，同时标出每个时辰的吉凶。</p></article>
+  </div>
+</div></section>
+<section class="band wrist"><div class="in">
+  <img src="img/watch.jpg" width="416" height="496" loading="lazy" alt="Apple Watch：农历、宜忌、时辰、天气和节气倒数">
+  <div><h2>不用掏手机也能看</h2>
+    <div class="more">
+      <div><h3>Apple Watch</h3><p>抬腕看农历、宜忌和时辰，也能放到表盘上。</p></div>
+      <div><h3>灵动岛</h3><p>时辰、天气、黄历、倒数日和今日日程，长按展开查看。</p></div>
+      <div><h3>小组件</h3><p>把今天的黄历和倒数日放到桌面。</p></div>
+      <div><h3>日程</h3><p>系统日历里的安排，和当天的农历、宜忌排在一起。</p></div>
+    </div>
+  </div>
+</div></section>
+<section class="band night" id="install"><div class="in">
+  <h2>三步装好</h2>
+  <ol class="steps">
+    <li><h3>装 TestFlight</h3><p>在 App Store 下载 <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight</a>，这是苹果官方的测试工具。</p></li>
+    <li><h3>打开邀请链接</h3><p>用 iPhone 或 iPad 点下面的按钮，再点“接受”和“安装”。</p></li>
+    <li><h3>装到手表</h3><p>打开 iPhone 上的 Watch App，找到三象历，点“安装”。</p></li>
+  </ol>
+  <a class="btn" href="https://testflight.apple.com/join/rYrkyje3">打开 TestFlight 邀请</a>
+</div></section>
+<section class="band"><div class="in">
+  <h2>安装前想知道的</h2>
+  <div class="faq">
+    <div><h3>要钱吗？</h3><p>测试版免费。</p></div>
+    <div><h3>链接打不开或提示不能加入？</h3><p>可能是名额已满，或者新版本还在等苹果审核，过一阵再试。</p></div>
+    <div><h3>测试版能用多久？</h3><p>每个版本最多 90 天。在 TestFlight 里更新到新版即可继续使用。建议偶尔在“设置 › 备份与恢复”导出一份数据。</p></div>
+    <div><h3>会用到我的哪些信息？</h3><p>查当地天气时，位置坐标会发给天气服务 Open-Meteo。日历日程只在本机读取，八字的出生信息只保存在本机。</p></div>
+    <div><h3>遇到问题怎么反馈？</h3><p>在 TestFlight 里打开三象历的页面，点“发送 Beta 版反馈”。</p></div>
+    <div><h3>宜忌和命理准吗？</h3><p>内容按传统历书规则推算，仅供传统文化参考，不要用来代替医疗、法律或投资方面的专业意见。</p></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="in">三象历 Lunisol · 天气数据来自 <a href="https://open-meteo.com">Open-Meteo</a> · 截图来自 iOS 模拟器，2026 年 12 月 17 日</div></footer>
+</body>
+</html>
