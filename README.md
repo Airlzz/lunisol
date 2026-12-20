@@ -1,5 +1,5 @@
-<p align="center"><img src="img/icon.png" width="112" alt="三象历图标"></p>
-<h1 align="center">三象历 · Lunisol</h1>
+<p align="center"><img src="img/icon.png" width="112" alt="晴宜万年历图标"></p>
+<h1 align="center">晴宜万年历 · Almasky</h1>
 <p align="center">今天宜什么、忌什么、哪个时辰好，打开就知道。<br>支持 iPhone、iPad 和 Apple Watch。</p>
 <p align="center"><a href="https://testflight.apple.com/join/rYrkyje3"><b>用 TestFlight 免费试用</b></a></p>
 <p align="center">
@@ -21,7 +21,7 @@
 
 1. 在 App Store 下载 [TestFlight](https://apps.apple.com/app/testflight/id899247664)。
 2. 用 iPhone 或 iPad 打开[邀请链接](https://testflight.apple.com/join/rYrkyje3)，点“接受”，再点“安装”。
-3. 想装到手表，打开 iPhone 上的 Watch App，找到三象历，点“安装”。
+3. 想装到手表，打开 iPhone 上的 Watch App，找到晴宜万年历，点“安装”。
 
 需要 iOS 17 或更新版本，手表需要 watchOS 10。每个测试版本最多可用 90 天，更新后可继续使用。
 
