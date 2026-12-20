@@ -27,6 +27,7 @@
 
 ## 说明
 
+- [隐私政策](https://airlzz.github.io/lunisol/privacy.html) · [帮助与联系](https://airlzz.github.io/lunisol/support.html)
 - 查当地天气时，位置坐标会发给 [Open-Meteo](https://open-meteo.com)。日历日程只在本机读取。
 - 黄历和命理内容仅供传统文化参考。
 - 这个仓库只放介绍页，不包含 App 源码和安装包。
