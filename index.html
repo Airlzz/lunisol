@@ -113,7 +113,7 @@ footer a{color:var(--pale)}
   <div class="row">
     <article><div class="crop"><img src="img/huangli.jpg" width="720" height="1566" loading="lazy" alt="黄历页：宜忌和今日通书"></div><h3>黄历</h3><p>宜忌、冲煞、值神和十二时辰吉凶。看不懂的词点一下，有白话解释。</p></article>
     <article><div class="crop"><img src="img/agenda.jpg" width="720" height="1566" loading="lazy" alt="日程页：每天的安排配农历和宜忌"></div><h3>日程</h3><p>直接读取系统日历，按天列出，配上农历和当天的宜。也能放到灵动岛。</p></article>
-    <article><div class="crop"><img src="img/weather.jpg" width="720" height="1565" loading="lazy" alt="天气页：气温、提醒和逐时预报"></div><h3>天气</h3><p>逐时与多日预报、空气质量，暴雨、寒潮、大风这类天气会提前一晚提醒。</p></article>
+    <article><div class="crop"><img src="img/weather.jpg" width="720" height="1565" loading="lazy" alt="天气页：气温、提醒和逐时预报"></div><h3>天气</h3><p>逐时与多日预报，附近有机场实测时用来校准。暴雨、寒潮、大风这类天气会提前一晚提醒。</p></article>
   </div>
 </div></section>
 <section class="band"><div class="in" style="margin-top:calc(-1*clamp(48px,7vw,96px))">
@@ -141,6 +141,15 @@ footer a{color:var(--pale)}
 <section class="band news" id="news"><div class="in">
   <h2>最近更新</h2>
   <div class="log">
+    <time datetime="2026-12-25">12 月 25 日<small>1.0.0（12）</small></time>
+    <ul>
+      <li><b>天气更贴近实况。</b>附近机场有实测时，用它校准气温；20 公里内正在下雨、下雪或有雾，也会显示出来。网络慢时先出预报，实测到了再补上。</li>
+      <li><b>空气质量标明来源。</b>它是模型估算的，和官方监测站的数字会有差别，页面上现在写清楚了。</li>
+      <li><b>日期更准。</b>修正 2057 年中秋等少数农历日期、晚上 11 点后的“下一吉时”，以及黄历页放过夜后停在昨天的问题。</li>
+      <li><b>日程和提醒更可靠。</b>记事时改时间不再丢提醒，零点的日程正常显示，纪念日的起始年份能存住，灵动岛结束后再打开 App 会恢复。</li>
+      <li><b>大字号更好读。</b>特大字号下，文字不再重叠。月历补上了圣诞节、母亲节和父亲节。</li>
+      <li><b>备份更完整。</b>倒数日的置顶也会一起备份。</li>
+    </ul>
     <time datetime="2026-12-24">12 月 24 日<small>1.0.0（11）</small></time>
     <ul>
       <li><b>新增“每月初一提醒”。</b>每个农历月的第一天送你一句鼓励，好好开始这个月，闰月也有。</li>
